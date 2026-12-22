@@ -8,7 +8,9 @@
 		"dev": "tsx src/hello.ts",
 		"ask": "tsx src/cli.ts",
 		"build": "tsc",
-		"sim1": "tsx src/experiments/embed-sim.ts"
+		"embedsim": "tsx src/experiments/1-embed-sim.ts",
+		"chunksim": "tsx src/experiments/2-chunk-sim.ts",
+		"hybridsim": "tsx src/experiments/3-hybrid-sim.ts"
 	},
 	"keywords": [],
 	"author": "",
