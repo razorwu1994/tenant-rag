@@ -7,7 +7,8 @@
 		"test": "echo \"Error: no test specified\" && exit 1",
 		"dev": "tsx src/hello.ts",
 		"ask": "tsx src/cli.ts",
-		"build": "tsc"
+		"build": "tsc",
+		"sim1": "tsx src/experiments/embed-sim.ts"
 	},
 	"keywords": [],
 	"author": "",

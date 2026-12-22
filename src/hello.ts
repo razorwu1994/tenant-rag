@@ -28,6 +28,7 @@ const embRes = await bedrock.send(
 	}),
 )
 const embedding = JSON.parse(new TextDecoder().decode(embRes.body)).embedding
+
 console.log('embedding 维度：', embedding.length)
 
 // 3. 测试对话模型（用 Converse API，以后换别的模型也不用改代码）
